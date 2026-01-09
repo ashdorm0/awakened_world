@@ -1,0 +1,3 @@
+# Core dependencies
+# colorama>=0.4.6  # For colored terminal text (optional, uncomment to use)
+# pyyaml>=6.0      # For YAML data files (optional, uncomment to use)
